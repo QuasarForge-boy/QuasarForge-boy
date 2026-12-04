@@ -9,6 +9,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-QuasarForge--boy-181717?style=flat-square&logo=github)](https://github.com/QuasarForge-boy)
 [![Dev Notes](https://img.shields.io/badge/Dev%20Notes-Online%20Docs-0A59F7?style=flat-square&logo=githubpages&logoColor=white)](https://quasarforge-boy.github.io/dev-notes/)
+[![HarmonyOS Award](https://img.shields.io/badge/Henan%20HarmonyOS-Provincial%201st%20Prize-D97706?style=flat-square&logo=harmonyos&logoColor=white)](#)
 [![Location](https://img.shields.io/badge/Location-China-4B5563?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
 </div>
@@ -20,6 +21,13 @@
 - 🔭 Currently building **full-stack TypeScript web apps**, **HarmonyOS (ArkTS) native apps**, and **AI-powered utility tools**.
 - 🛠️ Passionate about turning real-world campus & daily pain points into clean, usable products — from contract-first architecture to end-to-end delivery.
 - 🌱 Continuously exploring AI agents, cross-device sync, and modern developer tooling.
+
+---
+
+### 🏆 Honors & Awards / 荣誉奖项
+
+- 🥇 **河南省级鸿蒙赛 · 省级一等奖**（*First Prize, Henan Provincial HarmonyOS Competition*）  
+  主导项目全流程设计、核心方案落地与现场评委答辩，凭借完整的工程架构与出色的答辩表现获得评委高度认可。
 
 ---
 
