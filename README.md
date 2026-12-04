@@ -8,6 +8,7 @@
 *聚焦实用工程：从校园应用、AI 视觉到鸿蒙原生跨端生态。*
 
 [![GitHub](https://img.shields.io/badge/GitHub-QuasarForge--boy-181717?style=flat-square&logo=github)](https://github.com/QuasarForge-boy)
+[![Dev Notes](https://img.shields.io/badge/Dev%20Notes-Online%20Docs-0A59F7?style=flat-square&logo=githubpages&logoColor=white)](https://quasarforge-boy.github.io/dev-notes/)
 [![Location](https://img.shields.io/badge/Location-China-4B5563?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
 </div>
@@ -26,6 +27,7 @@
 
 | Project | Visibility | Highlights / 项目亮点 | Tech Stack |
 | :--- | :---: | :--- | :--- |
+| **[mcp-doctor](https://github.com/QuasarForge-boy/mcp-doctor)**<br><sub>跨 Agent MCP 配置体检与转换 CLI</sub> | `Public` | Zero-dependency Node.js CLI to scan, diagnose, live-probe, and convert MCP server configs across Antigravity, Codex, Claude Code, Cursor, and Gemini CLI. | `Node.js` `MCP` `CLI` `Zero-Dependency` |
 | **[Pupil-number-search](https://github.com/QuasarForge-boy/Pupil-number-search)**<br><sub>瞳数寻物 · AI 校园失物招领</sub> | `Public` | AI-powered campus lost-and-found system with automatic color, shape & OCR text extraction, multi-filter search, Excel export, and analytics dashboard. | `Python` `Streamlit` `OpenCV` `PaddleOCR` `SQLite` |
 | **Harmony Carbon Footprint**<br><sub>鸿蒙碳行 · 低碳生活记录应用</sub> | `Private` | Offline-first HarmonyOS native carbon footprint app with versioned emission accounting, cross-device sync, points system, and a Java + Web admin backend. | `ArkTS` `HarmonyOS` `Java` `SQLite` `MySQL` `Redis` |
 | **EventFlow**<br><sub>聚点 · 校园活动智能平台</sub> | `Private` | End-to-end campus event lifecycle platform covering AI-assisted event planning, registration, location check-in, digital passes, and analytics review. | `TypeScript` `Full-Stack` `CloudBase` `AI` |
@@ -33,10 +35,23 @@
 
 ---
 
+### 📚 Engineering Notes / 技术笔记
+
+> 持续维护开源技术笔记库 **[dev-notes](https://github.com/QuasarForge-boy/dev-notes)** · 🌐 **[在线文档站阅读](https://quasarforge-boy.github.io/dev-notes/)**
+
+- **HarmonyOS / ArkTS**：[ArkTS 高频避坑与真机签名排查清单](https://github.com/QuasarForge-boy/dev-notes/blob/main/harmonyos/arkts-pitfalls-and-signing-checklist.md)
+- **AI Agents & MCP**：[多 AI Coding Agent 下的 MCP 配置统一与排障指南](https://github.com/QuasarForge-boy/dev-notes/blob/main/ai-and-agents/mcp-config-and-diagnostics-guide.md)
+- **CV & OCR**：[OpenCV + PaddleOCR 轻量图像特征提取与检索实战](https://github.com/QuasarForge-boy/dev-notes/blob/main/ai-and-cv/opencv-paddleocr-pipeline-notes.md)
+- **Full-Stack**：[Contract-First 契约驱动全栈开发实践（OpenAPI + SQL Schema）](https://github.com/QuasarForge-boy/dev-notes/blob/main/fullstack-web/contract-first-api-workflow.md)
+- **Engineering**：[GitHub 工程规范：提交习惯、隐私邮箱与开源脱敏清单](https://github.com/QuasarForge-boy/dev-notes/blob/main/engineering/github-workflow-and-privacy-checklist.md)
+
+---
+
 ### 🧰 Tech Stack / 技术栈
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/HarmonyOS%20%2F%20ArkTS-0A59F7?style=flat-square&logo=harmonyos&logoColor=white" alt="HarmonyOS" />
