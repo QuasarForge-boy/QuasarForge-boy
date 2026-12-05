@@ -76,8 +76,8 @@
 ### 📊 GitHub Overview
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=QuasarForge-boy&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight#gh-dark-mode-only" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=QuasarForge-boy&show_icons=true&hide_border=true&include_all_commits=true&theme=default#gh-light-mode-only" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QuasarForge-boy&layout=compact&hide_border=true&theme=tokyonight#gh-dark-mode-only" alt="Top Languages" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QuasarForge-boy&layout=compact&hide_border=true&theme=default#gh-light-mode-only" alt="Top Languages" />
+  <a href="https://github.com/QuasarForge-boy?tab=followers"><img src="https://img.shields.io/github/followers/QuasarForge-boy?label=Followers&style=flat-square&logo=github&color=181717" alt="GitHub Followers" /></a>
+  <a href="https://github.com/QuasarForge-boy?tab=repositories"><img src="https://img.shields.io/github/stars/QuasarForge-boy?affiliations=OWNER&style=flat-square&logo=github&color=F59E0B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/QuasarForge-boy/mcp-doctor"><img src="https://img.shields.io/badge/Public%20Tooling-mcp--doctor-0A59F7?style=flat-square&logo=nodedotjs&logoColor=white" alt="mcp-doctor" /></a>
+  <a href="https://quasarforge-boy.github.io/dev-notes/"><img src="https://img.shields.io/badge/Knowledge%20Base-dev--notes-10B981?style=flat-square&logo=readthedocs&logoColor=white" alt="dev-notes" /></a>
 </div>
