@@ -35,6 +35,7 @@
 
 | Project | Visibility | Highlights / 项目亮点 | Tech Stack |
 | :--- | :---: | :--- | :--- |
+| **[agy-relay](https://github.com/QuasarForge-boy/agy-relay)** · [Live Demo](https://quasarforge-boy.github.io/agy-relay/)<br><sub>Antigravity 零补丁缓存诊断与一键交接 MCP App</sub> | `Public` | Zero-patch, zero-rule-tax MCP App & CLI for Google Antigravity: KV-Cache cold-break attribution, 3-layer latency waterfall, 20K startup budget auditor, and 1-click 0-LLM session handoff. | `Node.js` `MCP App` `CLI` `Zero-Dependency` |
 | **[mcp-doctor](https://github.com/QuasarForge-boy/mcp-doctor)**<br><sub>跨 Agent MCP 配置体检与转换 CLI</sub> | `Public` | Zero-dependency Node.js CLI to scan, diagnose, live-probe, and convert MCP server configs across Antigravity, Codex, Claude Code, Cursor, and Gemini CLI. | `Node.js` `MCP` `CLI` `Zero-Dependency` |
 | **[Pupil-number-search](https://github.com/QuasarForge-boy/Pupil-number-search)**<br><sub>瞳数寻物 · AI 校园失物招领</sub> | `Public` | AI-powered campus lost-and-found system with automatic color, shape & OCR text extraction, multi-filter search, Excel export, and analytics dashboard. | `Python` `Streamlit` `OpenCV` `PaddleOCR` `SQLite` |
 | **Harmony Carbon Footprint**<br><sub>鸿蒙碳行 · 低碳生活记录应用</sub> | `Private` | Offline-first HarmonyOS native carbon footprint app with versioned emission accounting, cross-device sync, points system, and a Java + Web admin backend. | `ArkTS` `HarmonyOS` `Java` `SQLite` `MySQL` `Redis` |
