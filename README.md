@@ -35,7 +35,7 @@
 
 | Project | Visibility | Highlights / 项目亮点 | Tech Stack |
 | :--- | :---: | :--- | :--- |
-| **[agy-relay](https://github.com/QuasarForge-boy/agy-relay)** · [Live Demo](https://quasarforge-boy.github.io/agy-relay/)<br><sub>Antigravity 零补丁缓存诊断与一键交接 MCP App</sub> | `Public` | Zero-patch, zero-rule-tax MCP App & CLI for Google Antigravity: KV-Cache cold-break attribution, 3-layer latency waterfall, 20K startup budget auditor, and 1-click 0-LLM session handoff. | `Node.js` `MCP App` `CLI` `Zero-Dependency` |
+| **[agy-relay](https://github.com/QuasarForge-boy/agy-relay)** · [Live Demo](https://quasarforge-boy.github.io/agy-relay/) · [Awesome Listed](https://github.com/biTQ-m/awesome-antigravity-plugins)<br><sub>Antigravity 零补丁缓存诊断、插件场景热切与一键交接 MCP App</sub> | `Public` | Listed in `awesome-antigravity-plugins` (`v1.1`): KV-Cache cold-break attribution, 3-layer latency waterfall, 20K startup budget auditor, 1-click official plugin switches & custom scene presets (with undo), and 0-LLM session handoff. | `Node.js` `MCP App` `CLI` `Zero-Dependency` |
 | **[mcp-doctor](https://github.com/QuasarForge-boy/mcp-doctor)**<br><sub>跨 Agent MCP 配置体检与转换 CLI</sub> | `Public` | Zero-dependency Node.js CLI to scan, diagnose, live-probe, and convert MCP server configs across Antigravity, Codex, Claude Code, Cursor, and Gemini CLI. | `Node.js` `MCP` `CLI` `Zero-Dependency` |
 | **[Pupil-number-search](https://github.com/QuasarForge-boy/Pupil-number-search)**<br><sub>瞳数寻物 · AI 校园失物招领</sub> | `Public` | AI-powered campus lost-and-found system with automatic color, shape & OCR text extraction, multi-filter search, Excel export, and analytics dashboard. | `Python` `Streamlit` `OpenCV` `PaddleOCR` `SQLite` |
 | **Harmony Carbon Footprint**<br><sub>鸿蒙碳行 · 低碳生活记录应用</sub> | `Private` | Offline-first HarmonyOS native carbon footprint app with versioned emission accounting, cross-device sync, points system, and a Java + Web admin backend. | `ArkTS` `HarmonyOS` `Java` `SQLite` `MySQL` `Redis` |
@@ -79,6 +79,7 @@
 <div align="center">
   <a href="https://github.com/QuasarForge-boy?tab=followers"><img src="https://img.shields.io/github/followers/QuasarForge-boy?label=Followers&style=flat-square&logo=github&color=181717" alt="GitHub Followers" /></a>
   <a href="https://github.com/QuasarForge-boy?tab=repositories"><img src="https://img.shields.io/github/stars/QuasarForge-boy?affiliations=OWNER&style=flat-square&logo=github&color=F59E0B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/QuasarForge-boy/agy-relay"><img src="https://img.shields.io/badge/Awesome%20Listed-agy--relay-6366f1?style=flat-square&logo=google&logoColor=white" alt="agy-relay" /></a>
   <a href="https://github.com/QuasarForge-boy/mcp-doctor"><img src="https://img.shields.io/badge/Public%20Tooling-mcp--doctor-0A59F7?style=flat-square&logo=nodedotjs&logoColor=white" alt="mcp-doctor" /></a>
   <a href="https://quasarforge-boy.github.io/dev-notes/"><img src="https://img.shields.io/badge/Knowledge%20Base-dev--notes-10B981?style=flat-square&logo=readthedocs&logoColor=white" alt="dev-notes" /></a>
 </div>
